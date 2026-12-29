@@ -1,154 +1,307 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2907
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+/* =========================================
+   Twin Cities Animal Rescue - Shared Styles
+   Mobile-First Responsive Design
+   ========================================= */
 
-\f0\fs24 \cf0 /* =========================================\
-   Twin Cities Animal Rescue - Shared Styles\
-   Mobile-First Responsive Design\
-   ========================================= */\
-\
-* \{\
-  box-sizing: border-box;\
-\}\
-\
-body \{\
-  margin: 0;\
-  padding: 0;\
-  font-family: Arial, Helvetica, sans-serif;\
-  font-size: 1rem;\
-  line-height: 1.6;\
-  color: #1F2933;\
-  background-color: #F7FAF8;\
-\}\
-\
-/* Typography Hierarchy (2 Font Families Max) */\
-h1, h2, h3, legend, .site-title \{\
-  font-family: "Trebuchet MS", Verdana, sans-serif;\
-  color: #1E4D3B;\
-  line-height: 1.25;\
-  margin-top: 0;\
-\}\
-\
-h1 \{\
-  font-size: 1.85rem;\
-  margin-bottom: 1rem;\
-  border-bottom: 3px solid #C86D1F;\
-  padding-bottom: 0.4rem;\
-\}\
-\
-h2 \{\
-  font-size: 1.4rem;\
-  margin-bottom: 0.75rem;\
-\}\
-\
-h3 \{\
-  font-size: 1.15rem;\
-  margin-bottom: 0.5rem;\
-\}\
-\
-p \{\
-  margin-top: 0;\
-  margin-bottom: 1rem;\
-\}\
-\
-/* Header & Mobile-First Navigation */\
-header \{\
-  background-color: #1E4D3B;\
-  color: #FFFFFF;\
-  padding: 1rem 1.25rem;\
-\}\
-\
-.site-title \{\
-  color: #FFFFFF;\
-  font-size: 1.4rem;\
-  font-weight: bold;\
-  margin-bottom: 0.75rem;\
-\}\
-\
-nav ul \{\
-  list-style: none;\
-  margin: 0;\
-  padding: 0;\
-  display: flex;\
-  flex-direction: column;\
-  gap: 0.5rem;\
-\}\
-\
-nav a \{\
-  display: block;\
-  color: #FFFFFF;\
-  text-decoration: none;\
-  font-weight: bold;\
-  padding: 0.5rem 0.75rem;\
-  border-radius: 4px;\
-  background-color: rgba(255, 255, 255, 0.1);\
-\}\
-\
-nav a:hover,\
-nav a:focus \{\
-  background-color: #C86D1F;\
-  color: #FFFFFF;\
-\}\
-\
-/* Main Content Layout */\
-main \{\
-  max-width: 1000px;\
-  margin: 0 auto;\
-  padding: 1.5rem 1.25rem;\
-\}\
-\
-section \{\
-  background-color: #FFFFFF;\
-  border: 1px solid #DCE5E0;\
-  border-radius: 8px;\
-  padding: 1.25rem;\
-  margin-bottom: 1.5rem;\
-\}\
-\
-/* Responsive Media */\
-img,\
-video \{\
-  max-width: 100%;\
-  height: auto;\
-  display: block;\
-  border-radius: 6px;\
-  margin: 1rem 0;\
-\}\
-\
-figure \{\
-  margin: 1rem 0;\
-  padding: 1rem;\
-  background-color: #F7FAF8;\
-  border-left: 4px solid #1E4D3B;\
-  border-radius: 4px;\
-\}\
-\
-figcaption \{\
-  font-size: 0.95rem;\
-  color: #334E44;\
-  margin-top: 0.5rem;\
-\}\
-\
-/* Lists & Cards */\
-ul,\
-ol \{\
-  padding-left: 1.25rem;\
-  margin-bottom: 1rem;\
-\}\
-\
-li \{\
-  margin-bottom: 0.5rem;\
-\}\
-\
-.card-group \{\
-  display: flex;\
-  flex-direction: column;\
-  gap: 1rem;\
-\}\
-\
-.card \{\
-  background-color: #F7FAF8;\
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1F2933;
+  background-color: #F7FAF8;
+}
+
+/* Typography Hierarchy (2 Font Families Max) */
+h1, h2, h3, legend, .site-title {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #1E4D3B;
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 1.85rem;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid #C86D1F;
+  padding-bottom: 0.4rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* Header & Mobile-First Navigation */
+header {
+  background-color: #1E4D3B;
+  color: #FFFFFF;
+  padding: 1rem 1.25rem;
+}
+
+.site-title {
+  color: #FFFFFF;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+nav a {
+  display: block;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #C86D1F;
+  color: #FFFFFF;
+}
+
+/* Main Content Layout */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+
+section {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE5E0;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Responsive Media */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  margin: 1rem 0;
+}
+
+figure {
+  margin: 1rem 0;
+  padding: 1rem;
+  background-color: #F7FAF8;
+  border-left: 4px solid #1E4D3B;
+  border-radius: 4px;
+}
+
+figcaption {
+  font-size: 0.95rem;
+  color: #334E44;
+  margin-top: 0.5rem;
+}
+
+/* Lists & Cards */
+ul,
+ol {
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.card-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  background-color: #F7FAF8;
+  border: 1px solid #DCE5E0;
+  border-top: 4px solid #1E4D3B;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+/* Links & Call-to-Action Buttons */
+a {
+  color: #1E4D3B;
+  font-weight: bold;
+}
+
+a:hover,
+a:focus {
+  color: #C86D1F;
+}
+
+.cta-link {
+  display: inline-block;
+  background-color: #C86D1F;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 5px;
+  margin-top: 0.5rem;
+}
+
+.cta-link:hover,
+.cta-link:focus {
+  background-color: #1E4D3B;
+  color: #FFFFFF;
+}
+
+/* Form Styling (contact.html) */
+fieldset {
+  border: 1px solid #B8C7BF;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  background-color: #F7FAF8;
+}
+
+legend {
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0 0.5rem;
+}
+
+.form-field {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.35rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.65rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  color: #1F2933;
+  background-color: #FFFFFF;
+  border: 1px solid #8FA399;
+  border-radius: 4px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #C86D1F;
+  border-color: #C86D1F;
+}
+
+button[type="submit"] {
+  background-color: #C86D1F;
+  color: #FFFFFF;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-size: 1.05rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 0.85rem 1.5rem;
+  cursor: pointer;
+  width: 100%;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background-color: #1E4D3B;
+}
+
+/* Footer */
+footer {
+  background-color: #1E4D3B;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 1.25rem;
+  margin-top: 2rem;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   Media Query for Tablet & Desktop Screens
+   ========================================= */
+@media (min-width: 768px) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+  }
+
+  .site-title {
+    margin-bottom: 0;
+    font-size: 1.55rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 0.75rem;
+  }
+
+  nav a {
+    background-color: transparent;
+    padding: 0.5rem 1rem;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  section {
+    padding: 1.75rem;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .card-group {
+    flex-direction: row;
+  }
+
+  .card {
+    flex: 1;
+  }
+
+  button[type="submit"] {
+    width: auto;
+  }
 }
